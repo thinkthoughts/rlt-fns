@@ -1,0 +1,5 @@
+# RLT-FNS-001e — Mathematical completion candidates
+
+Three new Lean candidates: actual Matrix.rank upper bound for additive Cartesian matrices; C1 regularity of real rpow 3/2; positive-scale real-power ratio. Together with the prior local algebraic witness, these target the Taylor counterexample; derivative at zero and full Big-O negation still require explicit formalization. The actual Vogel geometry probe follows the pinned Exp2 radius, golden angle, 256 samples and row-major 16x16 reshape, using an affine x-field, global centering and a leading 3x3 minor. Nonzero numerical evidence is not an exact determinant certificate or a reproduction of the Fourier experiment. No upstream source copied. Effective rank based on normalized singular values differs from exact rank.
+
+All seventeen previously verified theorem sources pinned byte-for-byte. New Lean and Python execution pending. Statement comparator and adversarial gate tests deferred to a separate integrity increment to isolate mathematical compilation failures. No release approval or kernel changes.

@@ -19,7 +19,10 @@
     "rot_collision_transformed",
     "cartesian_factorization",
     "cartesian_minor_general",
-    "taylor_local_ratio"
+    "taylor_local_ratio",
+    "cartesian_rank_bound",
+    "taylor_c1",
+    "taylor_positive_witness"
   ],
   "baseline_declarations": [
     "seed_bits",
@@ -28,11 +31,15 @@
     "finite_image_bound"
   ],
   "review_status": "pending",
-  "identity_scope": "Exact source blob identities of both verified modules; independent elaborated statement comparison pending.",
+  "identity_scope": "Exact source identities of three verified modules; elaborated identity comparison pending.",
   "additional_baseline": [
     {
       "path": "lean/Strengthened.lean",
       "git_blob_sha": "c8d182e1900556bf41da05dfd67496f4d04fec3e"
+    },
+    {
+      "path": "lean/Correspondence.lean",
+      "git_blob_sha": "3211a1d0d5b64d7b388d711cd26d8ce9a371404f"
     }
   ]
 }

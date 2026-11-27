@@ -1,6 +1,7 @@
 import FNS
 import Strengthened
 import Correspondence
+import Completion
 #print axioms RLT.FNS.seed_bits
 #print axioms RLT.FNS.seed_bytes
 #print axioms RLT.FNS.parameter_count
@@ -18,3 +19,6 @@ import Correspondence
 #print axioms RLT.FNS.cartesian_factorization
 #print axioms RLT.FNS.cartesian_minor_general
 #print axioms RLT.FNS.taylor_local_ratio
+#print axioms RLT.FNS.cartesian_rank_bound
+#print axioms RLT.FNS.taylor_c1
+#print axioms RLT.FNS.taylor_positive_witness
