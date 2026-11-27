@@ -1,0 +1,7 @@
+# RLT-FNS-001f — Technical statement pin registration
+
+Candidate generation reported successful by user. Source revision expected cbfde9d0cb71c6babbfcbeaa2cab468030264c30. Snapshot supplied in chat and transcribed to claims/statement-pins.json. Compared against the four pinned source modules: 20 theorem names and one definition match, displayed statements agree within pretty-printer omissions, all 21 type digest strings and the one definition body digest have valid SHA-256 form, and all axiom lists are allowed. No independent digest recomputation; raw elaborated expressions not supplied. Whitespace transcription and digest correspondence must pass the fresh gate.
+
+The displayed types omit some inferred types (e.g. matrix dimensions in factorization, ZMod modulus in bijection, real versus natural exponents); source identities and fresh elaborated hashes remain essential. No theorem proof-body hash is recorded; source pins preserve the four modules. Candidate registration is technical baseline only, review_status pending. No release approval, independent reviewer or clean replay claimed. The user provided terminal success lines, not the complete test transcript or exact VPS HEAD for candidate generation.
+
+Next run bash scripts/verify.sh without --candidate. Expect 21 matched elaborated declarations. Then harden gate against end-to-end adversarial probes and separate release acceptance. Taylor full remainder statement and certified Vogel determinant remain open.

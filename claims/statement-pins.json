@@ -1,0 +1,231 @@
+{
+  "schema": "rlt-fns-statement-pins-v1",
+  "review_status": "pending",
+  "source_revision": "cbfde9d0cb71c6babbfcbeaa2cab468030264c30",
+  "provenance": "User-supplied VPS candidate snapshot, transcribed from chat; static source comparison by development assistant. Fresh replay pending.",
+  "declarations": {
+    "RLT.FNS.affine_minor_zero": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "theorem",
+      "type": "∀ (a b c x y z : ℝ),\n  (a + x) * ((b + y) * (c + z) - (b + z) * (c + y)) - (a + y) * ((b + x) * (c + z) - (b + z) * (c + x)) +\n      (a + z) * ((b + x) * (c + y) - (b + y) * (c + x)) =\n    0",
+      "type_sha256": "afd7e80032c1f12c1cc54f9bae0dfbcc614f80d40efa1bf08d23b680e850b868",
+      "value_sha256": null
+    },
+    "RLT.FNS.cartesian_factorization": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "theorem",
+      "type": "∀ {m : Type u_1} {n : Type u_2} (a : m → ℝ) (b : n → ℝ), ∃ U V, ∀ (i : m) (j : n), (U * V) i j = a i + b j",
+      "type_sha256": "6c840acc4fab175e55f24ed182603f733a99ab74da233b5eb466a6a94e59bb90",
+      "value_sha256": null
+    },
+    "RLT.FNS.cartesian_minor_general": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "theorem",
+      "type": "∀ {m : Type u_1} {n : Type u_2} (a : m → ℝ) (b : n → ℝ) (i j k : m) (x y z : n),\n  (a i + b x) * ((a j + b y) * (a k + b z) - (a j + b z) * (a k + b y)) -\n        (a i + b y) * ((a j + b x) * (a k + b z) - (a j + b z) * (a k + b x)) +\n      (a i + b z) * ((a j + b x) * (a k + b y) - (a j + b y) * (a k + b x)) =\n    0",
+      "type_sha256": "aa2479e854de33cc47e713b70fe51e7b23880cd740d71d6d42b6613eabbada85",
+      "value_sha256": null
+    },
+    "RLT.FNS.cartesian_rank_bound": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "theorem",
+      "type": "∀ {m : Type u_1} {n : Type u_2} [Fintype m] [inst : Fintype n] (a : m → ℝ) (b : n → ℝ),\n  (Matrix.of fun i j => a i + b j).rank ≤ 2",
+      "type_sha256": "6c23d8f20119d906a2624aeb60d1ed37d7c5462bb0a11c8afbab878c4809d646",
+      "value_sha256": null
+    },
+    "RLT.FNS.coprime_residue_cancel": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "theorem",
+      "type": "∀ {L : ℕ} (p q a b : ZMod L), q * p = 1 → p * a = p * b → a = b",
+      "type_sha256": "b5b91a9710a99cc5a4e946379b6f9667187c1c9ae13e03798adba7a22d5a7ee3",
+      "value_sha256": null
+    },
+    "RLT.FNS.coprime_stride_bijective": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "theorem",
+      "type": "∀ (L p : ℕ), p.Coprime L → Function.Bijective fun x => ↑p * x",
+      "type_sha256": "f64632337fb2b8a04a00cada6814b6b6d80a8ac90c091b50c53859d39e1433a0",
+      "value_sha256": null
+    },
+    "RLT.FNS.finite_encoding_count": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "theorem",
+      "type": "(2 ^ 64 - 2 ^ 53) ^ 3 < 2 ^ 192",
+      "type_sha256": "59533b72ac0d74d81e08e29776ed3efa6c7e97291c3e6cc1e631b5fef521fdc5",
+      "value_sha256": null
+    },
+    "RLT.FNS.finite_image_bound": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "theorem",
+      "type": "∀ {α : Type u_1} {β : Type u_2} [inst : DecidableEq β] (s : Finset α) (f : α → β), (Finset.image f s).card ≤ s.card",
+      "type_sha256": "097afd0dcda0a078c12832a1dd1fb105938d8ddafee18f4e8598f89f4e8b5ea4",
+      "value_sha256": null
+    },
+    "RLT.FNS.noncartesian_minor_nonzero": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "theorem",
+      "type": "3 / 4 * (3 / 4 * (3 / 4) - -1 / 4 * (-1 / 4)) - -1 / 4 * (-1 / 4 * (3 / 4) - -1 / 4 * (-1 / 4)) +\n    -1 / 4 * (-1 / 4 * (-1 / 4) - 3 / 4 * (-1 / 4)) =\n  1 / 4",
+      "type_sha256": "b5c2c603172fd9fee72f3084b0f7af9a9b983fd054506e29da05a8efc95a1ab5",
+      "value_sha256": null
+    },
+    "RLT.FNS.parameter_count": {
+      "axioms": [
+        "propext"
+      ],
+      "kind": "theorem",
+      "type": "∀ (d H : ℕ), d * H + H = (d + 1) * H",
+      "type_sha256": "b4bbcd93d3ed4be3518c3a6c88d62244c98d7438c75e74488f3398c9a7f44201",
+      "value_sha256": null
+    },
+    "RLT.FNS.rotCoordinate": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "def",
+      "type": "ℕ → ℕ → ℕ → ℕ → ℚ × ℚ",
+      "type_sha256": "ca8ccb6b4ee0a0331dbaf7c1840465c97507ec1fb1491a17aef9a5b958936674",
+      "value_sha256": "e87b2eefca95261f9893cbe1ae6bd156b029937db1361a4c1c6c3ce8076a65ab"
+    },
+    "RLT.FNS.rot_collision": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "theorem",
+      "type": "(2 / 3 * (0 + 1 / 2), 2 / 3 * (-1 - 1 / 2)) = (2 / 3 * (1 - 1 / 2), 2 / 3 * (-1 - 1 / 2))",
+      "type_sha256": "ba9c77cca6e4eee6551547e7010465a3338d36054400b9a7d6e8a27d90793820",
+      "value_sha256": null
+    },
+    "RLT.FNS.rot_collision_transformed": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "theorem",
+      "type": "∀ (cx cy s : ℚ),\n  (cx + s * (RLT.FNS.rotCoordinate 2 5 7 1).1, cy + s * (RLT.FNS.rotCoordinate 2 5 7 1).2) =\n    (cx + s * (RLT.FNS.rotCoordinate 2 5 7 2).1, cy + s * (RLT.FNS.rotCoordinate 2 5 7 2).2)",
+      "type_sha256": "0c50d2c9849ef76a5fab1012e39fa48a7aeb2e7b71bae802ad5adae34f531c78",
+      "value_sha256": null
+    },
+    "RLT.FNS.rot_coordinate_collision": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "theorem",
+      "type": "RLT.FNS.rotCoordinate 2 5 7 1 = RLT.FNS.rotCoordinate 2 5 7 2",
+      "type_sha256": "4d506b261efb6a80a648005daa9cf5cf6026c2bab7d8e9acb0d7b1cabbc7d5ec",
+      "value_sha256": null
+    },
+    "RLT.FNS.seed_bits": {
+      "axioms": [
+        "propext"
+      ],
+      "kind": "theorem",
+      "type": "3 * 64 = 192",
+      "type_sha256": "0aac1c74166a3bceee2dde93caf0c958777719b761d9ba0b8e5e5c136bdc6993",
+      "value_sha256": null
+    },
+    "RLT.FNS.seed_bytes": {
+      "axioms": [
+        "propext"
+      ],
+      "kind": "theorem",
+      "type": "3 * 8 = 24",
+      "type_sha256": "6175ee708a42b5b50736b70f2c8558d076bfb9e1c72116743e01c7c44e31bce1",
+      "value_sha256": null
+    },
+    "RLT.FNS.seed_capacity": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "theorem",
+      "type": "∀ {β : Type u_1} [inst : DecidableEq β] (f : (Fin 192 → Bool) → β), (Finset.image f Finset.univ).card ≤ 2 ^ 192",
+      "type_sha256": "e907a55db8c60b9793151ea9bcee1c781849e2cc0c27d7612b112610268bfd70",
+      "value_sha256": null
+    },
+    "RLT.FNS.taylor_c1": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "theorem",
+      "type": "ContDiff ℝ 1 fun x => x ^ (3 / 2)",
+      "type_sha256": "64cf00e7e4f0f08500e3099c88ba5b98067e6f4d82fbd726dbccdb8fc74b6250",
+      "value_sha256": null
+    },
+    "RLT.FNS.taylor_local_ratio": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "theorem",
+      "type": "∀ (K δ : ℝ), 0 < δ → ∃ n, 0 < n ∧ K < n ∧ 0 < 1 / n ^ 2 ∧ 1 / n ^ 2 < δ ∧ 1 / n ^ 3 / (1 / n ^ 2) ^ 2 = n",
+      "type_sha256": "1bb36b6dbedc3e931562dc9774a80279b0f9f8d46e7d57c2507e96e2f2d7e617",
+      "value_sha256": null
+    },
+    "RLT.FNS.taylor_positive_witness": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "theorem",
+      "type": "∀ (n : ℝ), 0 < n → (1 / n ^ 2) ^ (3 / 2) / (1 / n ^ 2) ^ 2 = n",
+      "type_sha256": "88d95bf7ab1a7e734d79f6a4ad835fb7f13cb3bb6e70a1abbe578468597bcd0c",
+      "value_sha256": null
+    },
+    "RLT.FNS.taylor_ratio_unbounded": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "theorem",
+      "type": "∀ (K : ℝ), ∃ n, 0 < n ∧ K < n ∧ 1 / n ^ 3 / (1 / n ^ 2) ^ 2 = n",
+      "type_sha256": "82b2036e61ae6fea7b57b8e565c675bf108837d55db14c9e55051fa1a415f733",
+      "value_sha256": null
+    }
+  }
+}
