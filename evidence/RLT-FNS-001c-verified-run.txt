@@ -1,0 +1,23 @@
+User-reported VPS run, 2026-11-27. Fast-forward 23fc675..60bb071; code revision 60bb071d58b178a0a0149982e0f310bfe905bf17. Relevant output transcribed from supplied terminal transcript; not an independently executed replay. No separate exit-code capture supplied.
+
+Coprime stride cases: 6087
+First shared-coordinate collision for 1<=M<=256: (3, 1, 2, (Fraction(1, 3), Fraction(-1, 1)))
+Non-Cartesian centered affine 3x3 minor: 1/4
+Taylor ratios checked: 100
+EXACT CHECKS PASSED (finite evidence only)
+Ran 3 tests in 0.609s
+OK
+Build completed successfully (8927 jobs).
+
+'RLT.FNS.seed_bits' depends on axioms: [propext]
+'RLT.FNS.seed_bytes' depends on axioms: [propext]
+'RLT.FNS.parameter_count' depends on axioms: [propext]
+'RLT.FNS.finite_image_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLT.FNS.seed_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLT.FNS.finite_encoding_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLT.FNS.coprime_residue_cancel' depends on axioms: [propext, Quot.sound]
+'RLT.FNS.rot_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLT.FNS.affine_minor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLT.FNS.noncartesian_minor_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLT.FNS.taylor_ratio_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Baseline source identity and registered axiom reports passed: 11

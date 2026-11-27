@@ -18,7 +18,9 @@
         "physical": "pending"
       },
       "evidence": [
-        "evidence/RLT-FNS-001b-lean-reported.txt"
+        "evidence/RLT-FNS-001b-lean-reported.txt",
+        "evidence/RLT-FNS-001c-verified-run.txt",
+        "docs/RLT-FNS-001c-VERIFICATION.md"
       ]
     },
     {
@@ -37,7 +39,9 @@
         "physical": "pending"
       },
       "evidence": [
-        "evidence/RLT-FNS-001b-lean-reported.txt"
+        "evidence/RLT-FNS-001b-lean-reported.txt",
+        "evidence/RLT-FNS-001c-verified-run.txt",
+        "docs/RLT-FNS-001c-VERIFICATION.md"
       ]
     },
     {
@@ -56,7 +60,9 @@
         "physical": "pending"
       },
       "evidence": [
-        "evidence/RLT-FNS-001b-lean-reported.txt"
+        "evidence/RLT-FNS-001b-lean-reported.txt",
+        "evidence/RLT-FNS-001c-verified-run.txt",
+        "docs/RLT-FNS-001c-VERIFICATION.md"
       ]
     },
     {
@@ -137,14 +143,16 @@
       "verification": {
         "source_fidelity": "preliminary",
         "analytical": "pending",
-        "lean": "pending",
+        "lean": "user_reported_vps_pass_within_scope",
         "rlt": "pending",
         "software": "finite_checks_passed_within_scope",
         "physical": "pending"
       },
       "evidence": [
         "evidence/RLT-FNS-001b-exact-run.txt",
-        "docs/RLT-FNS-001b-EXACT-REVIEW.md"
+        "docs/RLT-FNS-001b-EXACT-REVIEW.md",
+        "evidence/RLT-FNS-001c-verified-run.txt",
+        "docs/RLT-FNS-001c-VERIFICATION.md"
       ]
     },
     {
@@ -157,14 +165,16 @@
       "verification": {
         "source_fidelity": "preliminary",
         "analytical": "pending",
-        "lean": "pending",
+        "lean": "user_reported_vps_pass_within_scope",
         "rlt": "pending",
         "software": "finite_checks_passed_within_scope",
         "physical": "pending"
       },
       "evidence": [
         "evidence/RLT-FNS-001b-exact-run.txt",
-        "docs/RLT-FNS-001b-EXACT-REVIEW.md"
+        "docs/RLT-FNS-001b-EXACT-REVIEW.md",
+        "evidence/RLT-FNS-001c-verified-run.txt",
+        "docs/RLT-FNS-001c-VERIFICATION.md"
       ]
     },
     {
