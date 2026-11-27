@@ -1,0 +1,4 @@
+Development container execution of certificate implementation, prior to GitHub commit; VPS replay pending.
+Vogel determinant lower bound: 67230883574507370657/62500000000000000000000
+Vogel determinant upper bound: 268923534298029482913/250000000000000000000000
+VOGEL RATIONAL ENCLOSURE PASSED: 0.001075694 < det < 0.001075695

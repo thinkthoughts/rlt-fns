@@ -11,6 +11,7 @@ lake env lean -DwarningAsError=true lean/Completion.lean
 lake env lean -DwarningAsError=true lean/Taylor.lean
 python3 scripts/check_axioms.py
 python3 scripts/check_vogel.py
+python3 scripts/certify_vogel.py
 if [[ "${1:-}" == "--candidate" ]]; then
   python3 scripts/statement_gate.py --candidate
 elif [[ "$#" == 0 ]]; then
