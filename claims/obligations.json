@@ -174,10 +174,10 @@
       "disposition": "correction_candidate",
       "verification": {
         "source_fidelity": "preliminary",
-        "analytical": "pending",
+        "analytical": "rational_enclosure_user_reported_pass_within_scope",
         "lean": "user_reported_vps_pass_within_scope",
         "rlt": "pending",
-        "software": "finite_checks_passed_within_scope",
+        "software": "user_reported_vps_rational_enclosure_pass",
         "physical": "pending"
       },
       "evidence": [
@@ -188,7 +188,11 @@
         "evidence/RLT-FNS-001d-verified-run.txt",
         "docs/RLT-FNS-001d-VERIFICATION.md",
         "evidence/RLT-FNS-001e-verified-run.txt",
-        "docs/RLT-FNS-001e-VERIFICATION.md"
+        "docs/RLT-FNS-001e-VERIFICATION.md",
+        "docs/RLT-FNS-001g-B-VERIFICATION.md",
+        "docs/RLT-FNS-001g-B-INTEGRITY.md",
+        "docs/RLT-FNS-001g-C-VOGEL.md",
+        "evidence/RLT-FNS-001g-C-verified-run.txt"
       ]
     },
     {

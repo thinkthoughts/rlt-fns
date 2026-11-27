@@ -1,0 +1,8 @@
+User-reported VPS terminal output. Expected revision 722cb2e0f6e79ef2d1b131da509bb6f3a40ee43f; exact VPS HEAD, complete test transcript and explicit process exit code not separately supplied. No independent replay.
+
+Vogel affine x-field centered leading 3x3 minor: 0.0010756941371921503
+VOGEL NUMERICAL PROBE PASSED (not an exact rank proof)
+Vogel determinant lower bound: 67230883574507370657/62500000000000000000000
+Vogel determinant upper bound: 268923534298029482913/250000000000000000000000
+VOGEL RATIONAL ENCLOSURE PASSED: 0.001075694 < det < 0.001075695
+Elaborated statement and definition snapshot matched: 24
