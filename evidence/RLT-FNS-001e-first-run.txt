@@ -1,0 +1,2 @@
+User-reported VPS build failure at expected revision dfa8c398e5e275b4edf88cc2f35a40eb70765350.
+Completion.lean:30:8 invalid rewrite argument h2 (simplified to True); line 35:8 no goals to be solved. No other errors supplied. Strict axiom gate and Vogel probe not reached. Repair uses explicitly typed rpow_natCast equalities and exact exponent identity, retaining theorem statements. Replay pending.
