@@ -1,0 +1,6 @@
+User-reported VPS terminal output, 2026-11-27. Expected revision cd937435673454ca6ecf4c4bd9093201c7f6ca98, inferred from preceding pull instructions; exact VPS HEAD, full transcript and process exit code not separately supplied. No independent replay.
+
+Baseline source identity and registered axiom reports passed: 20
+Vogel affine x-field centered leading 3x3 minor: 0.0010756941371921503
+VOGEL NUMERICAL PROBE PASSED (not an exact rank proof)
+Elaborated statement and definition snapshot matched: 21
