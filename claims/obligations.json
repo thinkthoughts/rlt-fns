@@ -12,12 +12,14 @@
       "verification": {
         "source_fidelity": "preliminary",
         "analytical": "pending",
-        "lean": "pending",
+        "lean": "user_reported_vps_pass_within_scope",
         "rlt": "pending",
         "software": "pending",
         "physical": "pending"
       },
-      "evidence": []
+      "evidence": [
+        "evidence/RLT-FNS-001b-lean-reported.txt"
+      ]
     },
     {
       "id": "FNS-02",
@@ -29,12 +31,14 @@
       "verification": {
         "source_fidelity": "preliminary",
         "analytical": "pending",
-        "lean": "pending",
+        "lean": "user_reported_vps_pass_within_scope",
         "rlt": "pending",
         "software": "pending",
         "physical": "pending"
       },
-      "evidence": []
+      "evidence": [
+        "evidence/RLT-FNS-001b-lean-reported.txt"
+      ]
     },
     {
       "id": "FNS-03",
@@ -46,12 +50,14 @@
       "verification": {
         "source_fidelity": "preliminary",
         "analytical": "pending",
-        "lean": "pending",
+        "lean": "user_reported_vps_pass_within_scope",
         "rlt": "pending",
         "software": "pending",
         "physical": "pending"
       },
-      "evidence": []
+      "evidence": [
+        "evidence/RLT-FNS-001b-lean-reported.txt"
+      ]
     },
     {
       "id": "FNS-04",

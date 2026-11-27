@@ -1,0 +1,26 @@
+{
+  "revision": "9a04ba90cfe428fdb0940f8c03c012c224588fc8",
+  "path": "lean/FNS.lean",
+  "git_blob_sha": "29eef71c15637baa6e3fd7c45201078669fa1818",
+  "expected_declarations": [
+    "seed_bits",
+    "seed_bytes",
+    "parameter_count",
+    "finite_image_bound",
+    "seed_capacity",
+    "finite_encoding_count",
+    "coprime_residue_cancel",
+    "rot_collision",
+    "affine_minor_zero",
+    "noncartesian_minor_nonzero",
+    "taylor_ratio_unbounded"
+  ],
+  "baseline_declarations": [
+    "seed_bits",
+    "seed_bytes",
+    "parameter_count",
+    "finite_image_bound"
+  ],
+  "review_status": "pending",
+  "identity_scope": "Whole original source blob identity; elaborated declaration type/value identity not yet implemented."
+}

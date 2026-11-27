@@ -5,4 +5,5 @@ python3 scripts/check_exact.py
 python3 -m unittest discover -s tests -v
 lake build
 lake env lean -DwarningAsError=true lean/FNS.lean
-lake env lean lean/Verify.lean
+lake env lean -DwarningAsError=true lean/Strengthened.lean
+python3 scripts/check_axioms.py

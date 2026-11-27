@@ -1,0 +1,11 @@
+User-reported VPS output, 2026-11-27. Expected branch revision 9a04ba90cfe428fdb0940f8c03c012c224588fc8; user did not provide git HEAD or complete transcript. No independent replay.
+
+Build completed successfully (8925 jobs).
+
+'RLT.FNS.seed_bits' depends on axioms: [propext]
+
+'RLT.FNS.seed_bytes' depends on axioms: [propext]
+
+'RLT.FNS.parameter_count' depends on axioms: [propext]
+
+'RLT.FNS.finite_image_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
