@@ -34,7 +34,7 @@
     "finite_image_bound"
   ],
   "review_status": "pending",
-  "identity_scope": "Exact source identities of all four verified mathematical modules; elaborated expression snapshot comparison is a separate gate.",
+  "identity_scope": "Exact source identities of five mathematical modules; elaborated expression snapshot comparison is a separate gate.",
   "additional_baseline": [
     {
       "path": "lean/Strengthened.lean",
@@ -47,6 +47,10 @@
     {
       "path": "lean/Completion.lean",
       "git_blob_sha": "ef01e948cf307da36e74db499455f4439d736c70"
+    },
+    {
+      "path": "lean/Taylor.lean",
+      "git_blob_sha": "a87cc63baa0916355a8084f4575be1bd03a6a610"
     }
   ]
 }

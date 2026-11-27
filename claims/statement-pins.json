@@ -1,8 +1,8 @@
 {
   "schema": "rlt-fns-statement-pins-v1",
   "review_status": "pending",
-  "source_revision": "cbfde9d0cb71c6babbfcbeaa2cab468030264c30",
-  "provenance": "User-supplied VPS candidate snapshot, transcribed from chat; static source comparison by development assistant. Fresh replay pending.",
+  "source_revision": "60a83a0c77d977f28c9e0d2e0a4736f8e733bc65",
+  "provenance": "Previously registered 21 declarations preserved; three Taylor declarations transcribed from user-supplied VPS candidate snapshot. Fresh comparison pending; independent review pending.",
   "declarations": {
     "RLT.FNS.affine_minor_zero": {
       "axioms": [
@@ -225,6 +225,39 @@
       "kind": "theorem",
       "type": "∀ (K : ℝ), ∃ n, 0 < n ∧ K < n ∧ 1 / n ^ 3 / (1 / n ^ 2) ^ 2 = n",
       "type_sha256": "82b2036e61ae6fea7b57b8e565c675bf108837d55db14c9e55051fa1a415f733",
+      "value_sha256": null
+    },
+    "RLT.FNS.taylor_value_zero": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "theorem",
+      "type": "0 ^ (3 / 2) = 0",
+      "type_sha256": "50e0631f4d63ef619fad5fa927c2b2a7fd3dd00fd4858b3629b722e701a3dc33",
+      "value_sha256": null
+    },
+    "RLT.FNS.taylor_derivative_zero": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "theorem",
+      "type": "deriv (fun x => x ^ (3 / 2)) 0 = 0",
+      "type_sha256": "d2376ab7b950eff9a23e686f16da8f2beeca2c86f71edf65f03bbfcfb8559775",
+      "value_sha256": null
+    },
+    "RLT.FNS.taylor_no_local_quadratic_bound": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "kind": "theorem",
+      "type": "¬∃ K δ, 0 < δ ∧ ∀ (x : ℝ), 0 < x → x < δ → |x ^ (3 / 2) - 0 ^ (3 / 2) - deriv (fun t => t ^ (3 / 2)) 0 * x| ≤ K * x ^ 2",
+      "type_sha256": "ad1e235c1f95350f57e3c78a2c9602869ed1f5b4558b6964e073640f1541d0ec",
       "value_sha256": null
     }
   }

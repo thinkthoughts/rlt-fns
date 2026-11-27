@@ -1,0 +1,7 @@
+User-reported VPS final output, expected revision 60a83a0c77d977f28c9e0d2e0a4736f8e733bc65; exact HEAD and full transcript not separately supplied. No independent replay.
+Baseline source identity and registered axiom reports passed: 23
+Vogel affine x-field centered leading 3x3 minor: 0.0010756941371921503
+VOGEL NUMERICAL PROBE PASSED (not an exact rank proof)
+Previously registered declaration identities preserved: 21
+Candidate snapshot written: /var/www/rlt-fns/.lake/fns-candidate-pins.json declarations: 24
+REVIEW PENDING; candidate is not an accepted pin file
