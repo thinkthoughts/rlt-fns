@@ -1,0 +1,3 @@
+# RLT-FNS-001g-B — Expanded baseline integrity
+
+User reported both positive controls matching all 24 declaration identities and all ten negative probes rejecting with expected diagnostics. Expected tested revision 9955c3e6f15285c3f98684ba95989f2a29c087e5. Together with prior candidate verification this supports the 23-theorem, one-definition baseline. No separate full normal verification transcript, exact VPS HEAD or independent replay supplied. The sorry probe checks strict elaboration rejection, not arbitrary custom axiom injection. Shared compiled cache and trust anchors remain trusted. No release acceptance or merge. Next: certified Vogel determinant with rational interval bounds, separate from Lean and floating-point evidence.
