@@ -8,7 +8,7 @@ theorem seed_capacity {β : Type*} [DecidableEq β]
     (Finset.univ.image f).card ≤ 2 ^ 192 := by
   calc
     _ ≤ (Finset.univ : Finset (Fin 192 → Bool)).card := finite_image_bound _ _
-    _ = 2 ^ 192 := by simp [Fintype.card_fun]
+    _ = 2 ^ 192 := by simp
 
 -- Count encodings with exponent not all ones; signed zero counted twice.
 theorem finite_encoding_count :

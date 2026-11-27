@@ -1,0 +1,6 @@
+User-reported VPS run at 23fc675f25f905215586c968f808257605ce43dc.
+Exact checks passed: 6087 coprime cases; collision M=3 indices 1,2; minor 1/4; 100 Taylor ratios.
+Three Python tests passed (0.626s).
+Lake build completed successfully (8927 jobs).
+Strict compilation failed at lean/Strengthened.lean:11:28: unused simp argument Fintype.card_fun.
+Axiom gate not reached. Repair removes redundant argument only; strict policy retained. Replay pending.
