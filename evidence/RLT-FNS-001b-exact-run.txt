@@ -1,0 +1,42 @@
+# RLT-FNS-001b — exact arithmetic run, 2026-11-27
+# Source revision bd70c6c812b47559d3eb571bcfaf14b6f7e41e6c
+# Python 3.13.5; retrieved two source files via GitHub and reconstructed locally.
+# Git blob IDs of local files match GitHub metadata:
+# feb751ec3aeae2959537a5a9189afb30a05ada58 scripts/check_exact.py
+# 08a57188066c4bdbf332f19e9466663f9cb15caf tests/test_exact.py
+# Local SHA-256:
+3cbf47189ef6fa2e20f88b4ef4b1731661bb17ce3736d203ec109cdab86cb07c  scripts/check_exact.py
+c4cb0e3f10e945cccc6fc4cdb11f9ba14a0d4dd07f44f9781f350d213ccac1d4  tests/test_exact.py
+$ python3 scripts/check_exact.py
+Coprime stride cases: 6087
+First shared-coordinate collision for 1<=M<=256: (3, 1, 2, (Fraction(1, 3), Fraction(-1, 1)))
+Non-Cartesian centered affine 3x3 minor: 1/4
+Taylor ratios checked: 100
+EXACT CHECKS PASSED (finite evidence only)
+$ python3 -m unittest discover -s tests -v
+test_degenerate (test_exact.ExactTests.test_degenerate) ... ok
+test_determinant_sign (test_exact.ExactTests.test_determinant_sign) ... ok
+test_full_check (test_exact.ExactTests.test_full_check) ... ok
+Ran 3 tests in 0.280s
+OK
+# test_full_check repeated the same exact-check output.
+$ python3 -O scripts/check_exact.py
+Coprime stride cases: 6087
+First shared-coordinate collision for 1<=M<=256: (3, 1, 2, (Fraction(1, 3), Fraction(-1, 1)))
+Non-Cartesian centered affine 3x3 minor: 1/4
+Taylor ratios checked: 100
+EXACT CHECKS PASSED (finite evidence only)
+# Supplemental interactive Python using rot from the same verified source:
+# M, distinct coordinates, duplicate count (M minus distinct)
+3 2 1
+4 3 1
+9 6 3
+18 12 6
+36 16 20
+64 45 19
+128 93 35
+256 214 42
+4352 4092 260
+16640 16128 512
+# Lean and Lake not installed in local execution environment; direct git network unavailable.
+# No Lean or RLT replay, upstream benchmark or physical experiment performed.

@@ -133,10 +133,13 @@
         "analytical": "pending",
         "lean": "pending",
         "rlt": "pending",
-        "software": "pending",
+        "software": "finite_checks_passed_within_scope",
         "physical": "pending"
       },
-      "evidence": []
+      "evidence": [
+        "evidence/RLT-FNS-001b-exact-run.txt",
+        "docs/RLT-FNS-001b-EXACT-REVIEW.md"
+      ]
     },
     {
       "id": "FNS-09",
@@ -150,10 +153,13 @@
         "analytical": "pending",
         "lean": "pending",
         "rlt": "pending",
-        "software": "pending",
+        "software": "finite_checks_passed_within_scope",
         "physical": "pending"
       },
-      "evidence": []
+      "evidence": [
+        "evidence/RLT-FNS-001b-exact-run.txt",
+        "docs/RLT-FNS-001b-EXACT-REVIEW.md"
+      ]
     },
     {
       "id": "FNS-10",
