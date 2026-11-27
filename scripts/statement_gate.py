@@ -9,10 +9,10 @@ import json
 from pathlib import Path
 import subprocess
 import tempfile
-import tomllib
 
 ROOT = Path(__file__).resolve().parents[1]
 MODULES = ["FNS","Strengthened","Correspondence","Completion"]
+EXPECTED_LAKEFILE = "name = \"rlt_fns\"\nversion = \"0.1.0\"\ndefaultTargets = [\"FNS\", \"Strengthened\", \"Correspondence\", \"Completion\"]\n\n[[require]]\nname = \"mathlib\"\ngit = \"https://github.com/leanprover-community/mathlib4.git\"\nrev = \"d13f23b723b8a846827a245b89c10fc7d3f11612\"\n\n[[lean_lib]]\nname = \"FNS\"\nsrcDir = \"lean\"\n\n[[lean_lib]]\nname = \"Strengthened\"\nsrcDir = \"lean\"\n\n[[lean_lib]]\nname = \"Correspondence\"\nsrcDir = \"lean\"\n\n[[lean_lib]]\nname = \"Completion\"\nsrcDir = \"lean\"\n"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 PINS = ROOT / "claims/statement-pins.json"
 CANDIDATE = ROOT / ".lake/fns-candidate-pins.json"
@@ -63,11 +63,9 @@ def inventory(root):
     actual = {p.relative_to(root).as_posix() for p in root.rglob("*.lean")
               if not {".lake", ".git"} & set(p.relative_to(root).parts)}
     require(actual == expected, "Lean source inventory mismatch: " + str(actual ^ expected))
-    lake = tomllib.loads((root / "lakefile.toml").read_text())
-    libs = lake.get("lean_lib", [])
-    require(libs == [{"name": m, "srcDir": "lean"} for m in MODULES],
-            "Lake library inventory mismatch")
-    require(lake.get("defaultTargets") == MODULES, "Lake default target mismatch")
+    # Exact configuration comparison, deliberately stricter than a TOML subset parser.
+    require((root / "lakefile.toml").read_bytes() == EXPECTED_LAKEFILE.encode("utf-8"),
+            "Lake configuration identity mismatch")
 
 def validate_rows(rows, expected):
     result = {}

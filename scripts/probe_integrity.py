@@ -58,7 +58,7 @@ def main():
         probe("unregistered file","lean/Unexpected.lean",lambda p:p.write_text("import Mathlib\n"),
               "statement_gate.py","Lean source inventory mismatch")
         probe("Lake target edit","lakefile.toml",lambda p:p.write_text(p.read_text().replace('"FNS", "Strengthened"','"Strengthened"')),
-              "statement_gate.py","Lake default target mismatch")
+              "statement_gate.py","Lake configuration identity mismatch")
         probe("valid altered theorem","lean/FNS.lean",lambda p:p.write_text(p.read_text().replace("3 * 64 = (192 : ℕ)","3 * 8 = (24 : ℕ)")),
               "statement_gate.py","elaborated declaration snapshot mismatch")
         probe("unregistered theorem","lean/Completion.lean",lambda p:p.write_text(p.read_text()+"\ntheorem RLT.FNS.extra : True := trivial\n"),

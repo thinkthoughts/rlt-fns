@@ -1,0 +1,2 @@
+User-reported VPS run at c20766f097c076a02b2400f9deab66623ee065b8.
+Exact arithmetic checks passed. Three existing tests passed; importing test_statement_gate failed under Python 3.10 because tomllib is unavailable. Lean build and adversarial harness were not reached. Repair replaces TOML parsing with exact registered Lake configuration comparison; no external dependency or Python upgrade required. Replay pending.
