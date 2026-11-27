@@ -1,0 +1,34 @@
+User-reported VPS verification, 2026-11-27. Fast-forward dfa8c39..dc7ded9; tested code revision dc7ded95debbbed25078629114f7b86ac2ae41a6 inferred from supplied pull transcript. Relevant terminal output transcribed; no independent replay or separate exit-code capture.
+
+Coprime stride cases: 6087
+First shared-coordinate collision for 1<=M<=256: (3, 1, 2, (Fraction(1, 3), Fraction(-1, 1)))
+Non-Cartesian centered affine 3x3 minor: 1/4
+Taylor ratios checked: 100
+EXACT CHECKS PASSED (finite evidence only)
+Ran 3 tests in 0.671s
+OK
+Build completed successfully (8931 jobs).
+
+'RLT.FNS.seed_bits' depends on axioms: [propext]
+'RLT.FNS.seed_bytes' depends on axioms: [propext]
+'RLT.FNS.parameter_count' depends on axioms: [propext]
+'RLT.FNS.finite_image_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLT.FNS.seed_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLT.FNS.finite_encoding_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLT.FNS.coprime_residue_cancel' depends on axioms: [propext, Quot.sound]
+'RLT.FNS.rot_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLT.FNS.affine_minor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLT.FNS.noncartesian_minor_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLT.FNS.taylor_ratio_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLT.FNS.coprime_stride_bijective' depends on axioms: [propext, Quot.sound]
+'RLT.FNS.rot_coordinate_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLT.FNS.rot_collision_transformed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLT.FNS.cartesian_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLT.FNS.cartesian_minor_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLT.FNS.taylor_local_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLT.FNS.cartesian_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLT.FNS.taylor_c1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLT.FNS.taylor_positive_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Baseline source identity and registered axiom reports passed: 20
+Vogel affine x-field centered leading 3x3 minor: 0.0010756941371921503
+VOGEL NUMERICAL PROBE PASSED (not an exact rank proof)
