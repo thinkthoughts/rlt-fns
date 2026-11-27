@@ -8,6 +8,7 @@ lake env lean -DwarningAsError=true lean/FNS.lean
 lake env lean -DwarningAsError=true lean/Strengthened.lean
 lake env lean -DwarningAsError=true lean/Correspondence.lean
 lake env lean -DwarningAsError=true lean/Completion.lean
+lake env lean -DwarningAsError=true lean/Taylor.lean
 python3 scripts/check_axioms.py
 python3 scripts/check_vogel.py
 if [[ "${1:-}" == "--candidate" ]]; then

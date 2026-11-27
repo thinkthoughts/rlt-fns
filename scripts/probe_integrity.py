@@ -52,7 +52,7 @@ def main():
                     p.unlink()
                 else:
                     p.write_bytes(original)
-        run(root,"statement_gate.py","Elaborated statement and definition snapshot matched: 21",True)
+        run(root,"statement_gate.py","Elaborated statement and definition snapshot matched: 24",True)
         probe("source edit","lean/FNS.lean",lambda p:p.write_text(p.read_text()+"\n-- changed\n"),
               "check_axioms.py","baseline source identity mismatch")
         probe("unregistered file","lean/Unexpected.lean",lambda p:p.write_text("import Mathlib\n"),
@@ -73,7 +73,7 @@ def main():
               "statement_gate.py","elaborated declaration snapshot mismatch")
         probe("missing axiom report","lean/Verify.lean",lambda p:p.write_text(p.read_text().replace("#print axioms RLT.FNS.seed_bits\n","")),
               "check_axioms.py","missing axiom reports")
-        run(root,"statement_gate.py","Elaborated statement and definition snapshot matched: 21",True)
+        run(root,"statement_gate.py","Elaborated statement and definition snapshot matched: 24",True)
     if any(sha(p)!=h for p,h in before.items()):
         raise RuntimeError("original source changed")
     print("INTEGRITY PROBES PASSED: 10 negative, 2 positive controls")

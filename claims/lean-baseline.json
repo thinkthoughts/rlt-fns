@@ -22,7 +22,10 @@
     "taylor_local_ratio",
     "cartesian_rank_bound",
     "taylor_c1",
-    "taylor_positive_witness"
+    "taylor_positive_witness",
+    "taylor_value_zero",
+    "taylor_derivative_zero",
+    "taylor_no_local_quadratic_bound"
   ],
   "baseline_declarations": [
     "seed_bits",

@@ -11,8 +11,8 @@ import subprocess
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
-MODULES = ["FNS","Strengthened","Correspondence","Completion"]
-EXPECTED_LAKEFILE = "name = \"rlt_fns\"\nversion = \"0.1.0\"\ndefaultTargets = [\"FNS\", \"Strengthened\", \"Correspondence\", \"Completion\"]\n\n[[require]]\nname = \"mathlib\"\ngit = \"https://github.com/leanprover-community/mathlib4.git\"\nrev = \"d13f23b723b8a846827a245b89c10fc7d3f11612\"\n\n[[lean_lib]]\nname = \"FNS\"\nsrcDir = \"lean\"\n\n[[lean_lib]]\nname = \"Strengthened\"\nsrcDir = \"lean\"\n\n[[lean_lib]]\nname = \"Correspondence\"\nsrcDir = \"lean\"\n\n[[lean_lib]]\nname = \"Completion\"\nsrcDir = \"lean\"\n"
+MODULES = ["FNS","Strengthened","Correspondence","Completion","Taylor"]
+EXPECTED_LAKEFILE = "name = \"rlt_fns\"\nversion = \"0.1.0\"\ndefaultTargets = [\"FNS\", \"Strengthened\", \"Correspondence\", \"Completion\", \"Taylor\"]\n\n[[require]]\nname = \"mathlib\"\ngit = \"https://github.com/leanprover-community/mathlib4.git\"\nrev = \"d13f23b723b8a846827a245b89c10fc7d3f11612\"\n\n[[lean_lib]]\nname = \"FNS\"\nsrcDir = \"lean\"\n\n[[lean_lib]]\nname = \"Strengthened\"\nsrcDir = \"lean\"\n\n[[lean_lib]]\nname = \"Correspondence\"\nsrcDir = \"lean\"\n\n[[lean_lib]]\nname = \"Completion\"\nsrcDir = \"lean\"\n\n[[lean_lib]]\nname = \"Taylor\"\nsrcDir = \"lean\"\n"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 PINS = ROOT / "claims/statement-pins.json"
 CANDIDATE = ROOT / ".lake/fns-candidate-pins.json"
@@ -116,6 +116,9 @@ def main():
     rows = [r for module in MODULES + ["Verify"] for r in enumerate_module(module)]
     actual = validate_rows(rows, expected)
     if args.candidate:
+        pinned = json.loads(PINS.read_text())["declarations"]
+        compare({k:actual[k] for k in pinned}, pinned)
+        print("Previously registered declaration identities preserved:", len(pinned))
         CANDIDATE.write_text(json.dumps({"declarations":actual},indent=2,sort_keys=True)+"\n")
         print("Candidate snapshot written:", CANDIDATE, "declarations:", len(actual))
         print("REVIEW PENDING; candidate is not an accepted pin file")
