@@ -1,0 +1,5 @@
+User-reported VPS final output, 2026-11-27. Expected revision d31b31d749cfa01b3bd87a61838d068b71781fdc, inferred from preceding instructions. Exact VPS HEAD, full normal verification/preflight log and full individual probe transcript not separately supplied. No independent replay.
+
+PASS: Elaborated statement and definition snapshot matched: 24
+
+INTEGRITY PROBES PASSED: 14 negative, 2 positive controls
