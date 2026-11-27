@@ -10,3 +10,11 @@ lake env lean -DwarningAsError=true lean/Correspondence.lean
 lake env lean -DwarningAsError=true lean/Completion.lean
 python3 scripts/check_axioms.py
 python3 scripts/check_vogel.py
+if [[ "${1:-}" == "--candidate" ]]; then
+  python3 scripts/statement_gate.py --candidate
+elif [[ "$#" == 0 ]]; then
+  python3 scripts/statement_gate.py
+else
+  echo "Unknown verification argument" >&2
+  exit 2
+fi
