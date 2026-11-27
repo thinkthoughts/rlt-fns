@@ -22,6 +22,8 @@ print(r.stdout, end="")
 print(r.stderr, end="")
 if r.returncode:
     raise SystemExit(r.returncode)
+if r.stderr.strip():
+    raise SystemExit('unexpected axiom stderr')
 seen = set()
 allowed = {"propext", "Classical.choice", "Quot.sound"}
 for line in r.stdout.splitlines():

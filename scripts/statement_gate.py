@@ -3,11 +3,13 @@ Enumerator adapted from our RLT-TI gate at bd06011aa5b562f8fe759064fa5f94cfc91ca
 Candidate generation never writes the accepted pin file.
 """
 import argparse
+import re
 import hashlib
 import json
 from pathlib import Path
 import subprocess
 import tempfile
+import tomllib
 
 ROOT = Path(__file__).resolve().parents[1]
 MODULES = ["FNS","Strengthened","Correspondence","Completion"]
@@ -61,6 +63,11 @@ def inventory(root):
     actual = {p.relative_to(root).as_posix() for p in root.rglob("*.lean")
               if not {".lake", ".git"} & set(p.relative_to(root).parts)}
     require(actual == expected, "Lean source inventory mismatch: " + str(actual ^ expected))
+    lake = tomllib.loads((root / "lakefile.toml").read_text())
+    libs = lake.get("lean_lib", [])
+    require(libs == [{"name": m, "srcDir": "lean"} for m in MODULES],
+            "Lake library inventory mismatch")
+    require(lake.get("defaultTargets") == MODULES, "Lake default target mismatch")
 
 def validate_rows(rows, expected):
     result = {}
@@ -92,6 +99,8 @@ def enumerate_module(module):
         require(not r.stderr.strip(), r.stderr)
         rows = []
         for line in r.stdout.splitlines():
+            if module == "Verify" and (re.fullmatch(r"\x27[^\x27]+\x27 depends on axioms: \[[^\]]*\]", line) or re.fullmatch(r"\x27[^\x27]+\x27 does not depend on any axioms", line)):
+                continue
             require(line.startswith("FNSGATE "), "unexpected output: " + line)
             rows.append(json.loads(line[len("FNSGATE "):]))
         return rows
@@ -106,7 +115,7 @@ def main():
     baseline = json.loads((ROOT / "claims/lean-baseline.json").read_text())
     expected = {"RLT.FNS."+n:"theorem" for n in baseline["expected_declarations"]}
     expected["RLT.FNS.rotCoordinate"] = "def"
-    rows = [r for module in MODULES for r in enumerate_module(module)]
+    rows = [r for module in MODULES + ["Verify"] for r in enumerate_module(module)]
     actual = validate_rows(rows, expected)
     if args.candidate:
         CANDIDATE.write_text(json.dumps({"declarations":actual},indent=2,sort_keys=True)+"\n")
