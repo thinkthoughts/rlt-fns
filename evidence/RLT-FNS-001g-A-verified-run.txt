@@ -1,0 +1,25 @@
+User-reported VPS adversarial suite output, 2026-11-27. Expected revision 8483b0b0b987cffb9d5831050211fec50859c876; exact VPS HEAD not separately supplied. Normal full verification transcript following compatibility repair not supplied. No independent replay.
+
+PASS: Elaborated statement and definition snapshot matched: 21
+PROBE: source edit
+PASS: baseline source identity mismatch
+PROBE: unregistered file
+PASS: Lean source inventory mismatch
+PROBE: Lake target edit
+PASS: Lake configuration identity mismatch
+PROBE: valid altered theorem
+PASS: elaborated declaration snapshot mismatch
+PROBE: unregistered theorem
+PASS: unexpected or duplicate declaration: RLT.FNS.extra
+PROBE: declaration in verification module
+PASS: unexpected or duplicate declaration: RLT.FNS.extra
+PROBE: forbidden axiom in proof
+PASS: sorry
+PROBE: altered definition body hash
+PASS: elaborated declaration snapshot mismatch
+PROBE: missing pin
+PASS: elaborated declaration snapshot mismatch
+PROBE: missing axiom report
+PASS: missing axiom reports
+PASS: Elaborated statement and definition snapshot matched: 21
+INTEGRITY PROBES PASSED: 10 negative, 2 positive controls

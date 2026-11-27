@@ -1,0 +1,7 @@
+# RLT-FNS-001g-A — Reported adversarial verification
+
+The supplied VPS transcript reports all ten negative probes rejected with their expected diagnostics and both positive statement comparison controls accepted. Expected tested revision: 8483b0b0b987cffb9d5831050211fec50859c876. The Python 3.10 compatibility repair is consistent with successful execution. No exact VPS HEAD or separate full normal verification transcript following that repair was supplied; no independent replay claimed.
+
+The valid substituted theorem probe demonstrates rejection of a specific mathematically valid but different statement. The sorry probe demonstrates strict elaboration rejection of sorry, not a general custom axiom bypass test. The successful final harness message also indicates its original-file digest checks passed. The probes use disposable source copies and trust the existing compiled Lake cache. They do not constitute an independent kernel checker, exhaustive adversarial verification, or protection against simultaneous alteration of all trust anchors.
+
+All four mathematical source modules and 21 registered declaration identities remain unchanged. Independent release acceptance remains pending. Next RLT-FNS-001g-B: formalize the derivative at zero and failure of a local quadratic Taylor remainder bound for the actual C1 real-power function. RLT-FNS-001g-C: certified Vogel determinant enclosure. No merge or kernel changes.
