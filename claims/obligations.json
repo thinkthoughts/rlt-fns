@@ -1,0 +1,210 @@
+{
+  "schema": "rlt-fns-obligations-v1",
+  "review_status": "pending",
+  "obligations": [
+    {
+      "id": "FNS-01",
+      "title": "Seed accounting",
+      "source": "FNS-SRC-001",
+      "locator": "sec:theory",
+      "target": "Three binary64 encodings occupy 24 bytes, excluding fixed program and configuration.",
+      "disposition": "analytical_candidate",
+      "verification": {
+        "source_fidelity": "preliminary",
+        "analytical": "pending",
+        "lean": "pending",
+        "rlt": "pending",
+        "software": "pending",
+        "physical": "pending"
+      },
+      "evidence": []
+    },
+    {
+      "id": "FNS-02",
+      "title": "Parameter count",
+      "source": "FNS-SRC-001",
+      "locator": "sec:apertures",
+      "target": "For positive d,H, dH weights plus H biases equals (d+1)H.",
+      "disposition": "analytical_candidate",
+      "verification": {
+        "source_fidelity": "preliminary",
+        "analytical": "pending",
+        "lean": "pending",
+        "rlt": "pending",
+        "software": "pending",
+        "physical": "pending"
+      },
+      "evidence": []
+    },
+    {
+      "id": "FNS-03",
+      "title": "Image cardinality",
+      "source": "FNS-SRC-001",
+      "locator": "prop:capacity",
+      "target": "For a fixed deterministic map on finite seeds, image cardinality is at most domain cardinality; finite binary64 triples have fewer than 2^192 encodings.",
+      "disposition": "formalization_candidate",
+      "verification": {
+        "source_fidelity": "preliminary",
+        "analytical": "pending",
+        "lean": "pending",
+        "rlt": "pending",
+        "software": "pending",
+        "physical": "pending"
+      },
+      "evidence": []
+    },
+    {
+      "id": "FNS-04",
+      "title": "Shannon entropy",
+      "source": "FNS-SRC-001",
+      "locator": "prop:capacity",
+      "target": "For a distribution on finite seeds and a fixed deterministic map, output entropy is at most seed entropy.",
+      "disposition": "formalization_candidate",
+      "verification": {
+        "source_fidelity": "preliminary",
+        "analytical": "pending",
+        "lean": "pending",
+        "rlt": "pending",
+        "software": "pending",
+        "physical": "pending"
+      },
+      "evidence": []
+    },
+    {
+      "id": "FNS-05",
+      "title": "Conditional Kolmogorov complexity",
+      "source": "FNS-SRC-001",
+      "locator": "prop:capacity",
+      "target": "Bound requires a specified coding convention, universal machine and fixed executable generator; configuration is side information.",
+      "disposition": "analytical_review",
+      "verification": {
+        "source_fidelity": "preliminary",
+        "analytical": "pending",
+        "lean": "pending",
+        "rlt": "pending",
+        "software": "pending",
+        "physical": "pending"
+      },
+      "evidence": []
+    },
+    {
+      "id": "FNS-06",
+      "title": "Escape evaluation",
+      "source": "FNS-SRC-001",
+      "locator": "eq:escape_idx; WerracleProof.lean",
+      "target": "Bounded fuel and first escape semantics; distinguish finite nonescape from infinite boundedness and pre-step versus post-step indexing.",
+      "disposition": "partial_upstream_evidence",
+      "verification": {
+        "source_fidelity": "preliminary",
+        "analytical": "pending",
+        "lean": "pending",
+        "rlt": "pending",
+        "software": "pending",
+        "physical": "pending"
+      },
+      "evidence": []
+    },
+    {
+      "id": "FNS-07",
+      "title": "Smooth escape potential",
+      "source": "FNS-SRC-001",
+      "locator": "eq:smooth_nu",
+      "target": "Bounds for finite valid inputs; quantify residual jumps and cutoff effects separately from exact continuity.",
+      "disposition": "open",
+      "verification": {
+        "source_fidelity": "preliminary",
+        "analytical": "pending",
+        "lean": "pending",
+        "rlt": "pending",
+        "software": "pending",
+        "physical": "pending"
+      },
+      "evidence": []
+    },
+    {
+      "id": "FNS-08",
+      "title": "Coprime strides",
+      "source": "FNS-SRC-001",
+      "locator": "eq:rot",
+      "target": "Multiplication by coprime stride permutes residues; within-cell indexing and cross-cell coordinate collisions separately.",
+      "disposition": "formalization_candidate",
+      "verification": {
+        "source_fidelity": "preliminary",
+        "analytical": "pending",
+        "lean": "pending",
+        "rlt": "pending",
+        "software": "pending",
+        "physical": "pending"
+      },
+      "evidence": []
+    },
+    {
+      "id": "FNS-09",
+      "title": "Taylor-ramp rank",
+      "source": "FNS-SRC-001",
+      "locator": "Experiment 2",
+      "target": "C1 gives o(s), not necessarily O(s²); nonzero gradient, sampling layout and normalization epsilon matter.",
+      "disposition": "correction_candidate",
+      "verification": {
+        "source_fidelity": "preliminary",
+        "analytical": "pending",
+        "lean": "pending",
+        "rlt": "pending",
+        "software": "pending",
+        "physical": "pending"
+      },
+      "evidence": []
+    },
+    {
+      "id": "FNS-10",
+      "title": "Numerical correspondence",
+      "source": "FNS-SRC-001",
+      "locator": "eq:quad_map; WerracleProof.lean",
+      "target": "Distinguish exact complex recurrence, binary64 radius-256 smooth kernel and Q16.16 radius-2 integer kernel.",
+      "disposition": "open",
+      "verification": {
+        "source_fidelity": "preliminary",
+        "analytical": "pending",
+        "lean": "pending",
+        "rlt": "pending",
+        "software": "pending",
+        "physical": "pending"
+      },
+      "evidence": []
+    },
+    {
+      "id": "FNS-11",
+      "title": "Benchmark reproduction",
+      "source": "FNS-SRC-001",
+      "locator": "Experiment 4; run_exp4; CSV",
+      "target": "Reproduce splits, preprocessing, hyperparameter selection, serialized bytes, dtype, warnings and accuracy with pinned dependencies.",
+      "disposition": "pending_execution",
+      "verification": {
+        "source_fidelity": "preliminary",
+        "analytical": "pending",
+        "lean": "pending",
+        "rlt": "pending",
+        "software": "pending",
+        "physical": "pending"
+      },
+      "evidence": []
+    },
+    {
+      "id": "FNS-12",
+      "title": "Energy per useful inference",
+      "source": "independent extension",
+      "locator": "Independent engineering extension",
+      "target": "Compare equivalent quality and workload with boot costs, memory traffic, runtime and measured energy boundaries.",
+      "disposition": "physical_evidence_required",
+      "verification": {
+        "source_fidelity": "preliminary",
+        "analytical": "pending",
+        "lean": "pending",
+        "rlt": "pending",
+        "software": "pending",
+        "physical": "pending"
+      },
+      "evidence": []
+    }
+  ]
+}

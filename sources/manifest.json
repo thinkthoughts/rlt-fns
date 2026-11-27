@@ -1,0 +1,63 @@
+{
+  "schema": "rlt-fns-source-register-v1",
+  "date": "2026-11-27",
+  "sources": [
+    {
+      "id": "FNS-SRC-001",
+      "authors": [
+        "Volkan Dagli",
+        "Zerrin Dagli",
+        "Daghan Dagli"
+      ],
+      "title": "Fractal Neural Synthesis: Constant-Storage Procedural Weight Derivation via Complex Quadratic Boundary Dynamics",
+      "version": "v4.0 manuscript in pinned repository",
+      "arxiv": "https://arxiv.org/abs/2611.32393",
+      "repository": "https://github.com/pCwOrM/fractal-neural-synthesis",
+      "revision": "be57087b8b368490e6ed49deb7ed60f0ff0b2fd0",
+      "artifacts": [
+        {
+          "path": "paper1_v4/latex/body.tex",
+          "git_blob_sha": "f73b42b6988aa0e5f274566116b8cbdb9c777c1d",
+          "url": "https://github.com/pCwOrM/fractal-neural-synthesis/blob/be57087b8b368490e6ed49deb7ed60f0ff0b2fd0/paper1_v4/latex/body.tex"
+        },
+        {
+          "path": "paper1_v4/experiments/run_paper1_v4_suite.py",
+          "git_blob_sha": "035a29798b5a4626532c86ca490f815f5ae0452e",
+          "url": "https://github.com/pCwOrM/fractal-neural-synthesis/blob/be57087b8b368490e6ed49deb7ed60f0ff0b2fd0/paper1_v4/experiments/run_paper1_v4_suite.py"
+        },
+        {
+          "path": "paper1_v4/data/exp4_real_world_summary.csv",
+          "git_blob_sha": "29fe671c4fc9940d82e47cbb32c29940469b63b0",
+          "url": "https://github.com/pCwOrM/fractal-neural-synthesis/blob/be57087b8b368490e6ed49deb7ed60f0ff0b2fd0/paper1_v4/data/exp4_real_world_summary.csv"
+        },
+        {
+          "path": "zenodo_lean4_package/Verify.lean",
+          "git_blob_sha": "e61aa828cab9306e405164f9095150c9c77c307c",
+          "url": "https://github.com/pCwOrM/fractal-neural-synthesis/blob/be57087b8b368490e6ed49deb7ed60f0ff0b2fd0/zenodo_lean4_package/Verify.lean"
+        },
+        {
+          "path": "zenodo_lean4_package/WerracleProof.lean",
+          "git_blob_sha": "792be1efc50fe27f116e56b815bcfb746e26a94f",
+          "url": "https://github.com/pCwOrM/fractal-neural-synthesis/blob/be57087b8b368490e6ed49deb7ed60f0ff0b2fd0/zenodo_lean4_package/WerracleProof.lean"
+        },
+        {
+          "path": "src/mandelbrot_core.py",
+          "git_blob_sha": "b224289c80f32d068f435f3aee0d14d496dd0c10",
+          "url": "https://github.com/pCwOrM/fractal-neural-synthesis/blob/be57087b8b368490e6ed49deb7ed60f0ff0b2fd0/src/mandelbrot_core.py"
+        },
+        {
+          "path": "tests/test_fractal_core.py",
+          "git_blob_sha": "93c25b49811cf2292bcdd9c56ec68507e7dac04b",
+          "url": "https://github.com/pCwOrM/fractal-neural-synthesis/blob/be57087b8b368490e6ed49deb7ed60f0ff0b2fd0/tests/test_fractal_core.py"
+        },
+        {
+          "path": "LICENSE",
+          "git_blob_sha": "8f338e82f96e7c155cf4370783967cffe10ac8c3",
+          "url": "https://github.com/pCwOrM/fractal-neural-synthesis/blob/be57087b8b368490e6ed49deb7ed60f0ff0b2fd0/LICENSE"
+        }
+      ],
+      "identity_note": "Git blob SHAs returned by GitHub; not independently computed SHA-256 digests. Published PDF correspondence pending.",
+      "rights": "Upstream BSL 1.1; inspect exact license for permitted use. No upstream code or manuscript copied into this repository."
+    }
+  ]
+}
