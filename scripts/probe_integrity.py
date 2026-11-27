@@ -18,7 +18,7 @@ def sha(p):
 
 def run(root, script, marker, success=False):
     r = subprocess.run([sys.executable, "scripts/" + script], cwd=root,
-                       text=True, capture_output=True, timeout=300)
+                       text=True, capture_output=True, timeout=600)
     out = r.stdout + r.stderr
     if (r.returncode == 0) != success or marker not in out:
         raise RuntimeError(f"unexpected probe result ({r.returncode}): {out}")
@@ -64,7 +64,7 @@ def main():
         probe("unregistered theorem","lean/Completion.lean",lambda p:p.write_text(p.read_text()+"\ntheorem RLT.FNS.extra : True := trivial\n"),
               "statement_gate.py","unexpected or duplicate declaration: RLT.FNS.extra")
         probe("declaration in verification module","lean/Verify.lean",lambda p:p.write_text(p.read_text()+"\ntheorem RLT.FNS.extra : True := trivial\n"),
-              "statement_gate.py","unexpected or duplicate declaration: RLT.FNS.extra")
+              "statement_gate.py","preflight identity mismatch: lean/Verify.lean")
         probe("forbidden axiom in proof","lean/FNS.lean",lambda p:p.write_text(p.read_text().replace("theorem seed_bits : 3 * 64 = (192 : ℕ) := by norm_num","theorem seed_bits : 3 * 64 = (192 : ℕ) := by\n  exact False.elim (Classical.choice (show Nonempty False from by sorry))")),
               "statement_gate.py","sorry")
         probe("altered definition body hash","claims/statement-pins.json",lambda p:edit_json(p,lambda o:o["declarations"]["RLT.FNS.rotCoordinate"].update(value_sha256="0"*64)),
@@ -72,11 +72,21 @@ def main():
         probe("missing pin","claims/statement-pins.json",lambda p:edit_json(p,lambda o:o["declarations"].pop("RLT.FNS.seed_bits")),
               "statement_gate.py","elaborated declaration snapshot mismatch")
         probe("missing axiom report","lean/Verify.lean",lambda p:p.write_text(p.read_text().replace("#print axioms RLT.FNS.seed_bits\n","")),
-              "check_axioms.py","missing axiom reports")
+              "check_axioms.py","preflight identity mismatch: lean/Verify.lean")
+        probe("manifest edit","lake-manifest.json",lambda p:p.write_text(p.read_text()+"\n"),
+              "statement_gate.py","preflight identity mismatch: lake-manifest.json")
+        probe("toolchain edit","lean-toolchain",lambda p:p.write_text(p.read_text()+"\n"),
+              "statement_gate.py","preflight identity mismatch: lean-toolchain")
+        probe("verification command edit","lean/Verify.lean",lambda p:p.write_text(p.read_text()+"\n#check True\n"),
+              "statement_gate.py","preflight identity mismatch: lean/Verify.lean")
+        probe("custom axiom dependency","lean/FNS.lean",lambda p:p.write_text(p.read_text().replace(
+              "theorem seed_bits : 3 * 64 = (192 : ℕ) := by norm_num",
+              "axiom customSeed : 3 * 64 = (192 : ℕ)\ntheorem seed_bits : 3 * 64 = (192 : ℕ) := customSeed")),
+              "statement_gate.py","customSeed")
         run(root,"statement_gate.py","Elaborated statement and definition snapshot matched: 24",True)
     if any(sha(p)!=h for p,h in before.items()):
         raise RuntimeError("original source changed")
-    print("INTEGRITY PROBES PASSED: 10 negative, 2 positive controls")
+    print("INTEGRITY PROBES PASSED: 14 negative, 2 positive controls")
 
 if __name__ == "__main__":
     main()

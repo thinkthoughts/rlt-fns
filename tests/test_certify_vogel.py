@@ -1,9 +1,15 @@
 import unittest
 from fractions import Fraction as Q
 from scripts.certify_vogel import (point, outward, add, mul, div, sqrt,
-                                  pi_interval, cos_interval, det3, certificate)
+                                  pi_interval, cos_interval, det3, certificate, atan_inv)
 
 class VogelTests(unittest.TestCase):
+    def test_float_rejected(self):
+        with self.assertRaises(TypeError):
+            point(0.1)
+    def test_atan_domain(self):
+        with self.assertRaises(ValueError):
+            atan_inv(1)
     def test_outward(self):
         a,b=outward(Q(-1,3),Q(1,3))
         self.assertLessEqual(a,Q(-1,3))

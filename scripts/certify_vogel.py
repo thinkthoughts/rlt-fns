@@ -5,6 +5,8 @@ from math import isqrt, factorial
 S = 10**24
 
 def point(x):
+    if not isinstance(x,(int,Q)):
+        raise TypeError('exact rational input required')
     x = Q(x)
     return x, x
 
@@ -40,6 +42,8 @@ def sqrt(a):
 
 def atan_inv(n):
     # Alternating series at 1/n: 32 terms, next term positive.
+    if not isinstance(n,int) or n<2:
+        raise ValueError('atan inverse requires integer n >= 2')
     z=Q(1,n)
     v=sum((-1)**j*z**(2*j+1)/ (2*j+1) for j in range(32))
     return outward(v,v+z**65/65)

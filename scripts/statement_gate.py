@@ -9,6 +9,10 @@ import json
 from pathlib import Path
 import subprocess
 import tempfile
+try:
+    from .preflight import static
+except ImportError:
+    from preflight import static
 
 ROOT = Path(__file__).resolve().parents[1]
 MODULES = ["FNS","Strengthened","Correspondence","Completion","Taylor"]
@@ -110,6 +114,7 @@ def main():
     ap.add_argument("--candidate", action="store_true")
     args = ap.parse_args()
     inventory(ROOT)
+    static(ROOT)
     baseline = json.loads((ROOT / "claims/lean-baseline.json").read_text())
     expected = {"RLT.FNS."+n:"theorem" for n in baseline["expected_declarations"]}
     expected["RLT.FNS.rotCoordinate"] = "def"
