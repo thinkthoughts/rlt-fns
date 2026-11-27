@@ -152,7 +152,9 @@
         "evidence/RLT-FNS-001b-exact-run.txt",
         "docs/RLT-FNS-001b-EXACT-REVIEW.md",
         "evidence/RLT-FNS-001c-verified-run.txt",
-        "docs/RLT-FNS-001c-VERIFICATION.md"
+        "docs/RLT-FNS-001c-VERIFICATION.md",
+        "evidence/RLT-FNS-001d-verified-run.txt",
+        "docs/RLT-FNS-001d-VERIFICATION.md"
       ]
     },
     {
@@ -174,7 +176,9 @@
         "evidence/RLT-FNS-001b-exact-run.txt",
         "docs/RLT-FNS-001b-EXACT-REVIEW.md",
         "evidence/RLT-FNS-001c-verified-run.txt",
-        "docs/RLT-FNS-001c-VERIFICATION.md"
+        "docs/RLT-FNS-001c-VERIFICATION.md",
+        "evidence/RLT-FNS-001d-verified-run.txt",
+        "docs/RLT-FNS-001d-VERIFICATION.md"
       ]
     },
     {

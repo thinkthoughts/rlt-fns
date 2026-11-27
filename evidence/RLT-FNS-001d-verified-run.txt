@@ -1,0 +1,6 @@
+User-reported VPS verification, 2026-11-27.
+Expected code revision: de6f0437de5f5595b82dbd22bf094b647eea6efe (based on immediately preceding pull instructions; user did not supply git HEAD or complete transcript).
+Reported final output, verbatim:
+Baseline source identity and registered axiom reports passed: 17
+
+This is the terminal success message of scripts/check_axioms.py, invoked after the Python checks, Lake build and strict Lean compilation by scripts/verify.sh. Individual axiom lines, exit status, complete transcript and independent replay were not supplied. The previous failed run is recorded separately.
