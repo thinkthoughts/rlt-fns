@@ -1,5 +1,6 @@
 import FNS
 import Strengthened
+import Correspondence
 #print axioms RLT.FNS.seed_bits
 #print axioms RLT.FNS.seed_bytes
 #print axioms RLT.FNS.parameter_count
@@ -11,3 +12,9 @@ import Strengthened
 #print axioms RLT.FNS.affine_minor_zero
 #print axioms RLT.FNS.noncartesian_minor_nonzero
 #print axioms RLT.FNS.taylor_ratio_unbounded
+#print axioms RLT.FNS.coprime_stride_bijective
+#print axioms RLT.FNS.rot_coordinate_collision
+#print axioms RLT.FNS.rot_collision_transformed
+#print axioms RLT.FNS.cartesian_factorization
+#print axioms RLT.FNS.cartesian_minor_general
+#print axioms RLT.FNS.taylor_local_ratio

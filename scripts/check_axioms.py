@@ -10,6 +10,11 @@ data = (root / p["path"]).read_bytes()
 blob = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
 if blob != p["git_blob_sha"]:
     raise SystemExit("baseline source identity mismatch")
+for entry in p["additional_baseline"]:
+    data = (root / entry["path"]).read_bytes()
+    blob = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
+    if blob != entry["git_blob_sha"]:
+        raise SystemExit("baseline source identity mismatch: " + entry["path"])
 expected = {"RLT.FNS." + n for n in p["expected_declarations"]}
 r = subprocess.run(["lake", "env", "lean", "-DwarningAsError=true", "lean/Verify.lean"],
                    cwd=root, text=True, capture_output=True)

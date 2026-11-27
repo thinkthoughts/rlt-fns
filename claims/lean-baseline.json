@@ -13,7 +13,13 @@
     "rot_collision",
     "affine_minor_zero",
     "noncartesian_minor_nonzero",
-    "taylor_ratio_unbounded"
+    "taylor_ratio_unbounded",
+    "coprime_stride_bijective",
+    "rot_coordinate_collision",
+    "rot_collision_transformed",
+    "cartesian_factorization",
+    "cartesian_minor_general",
+    "taylor_local_ratio"
   ],
   "baseline_declarations": [
     "seed_bits",
@@ -22,5 +28,11 @@
     "finite_image_bound"
   ],
   "review_status": "pending",
-  "identity_scope": "Whole original source blob identity; elaborated declaration type/value identity not yet implemented."
+  "identity_scope": "Exact source blob identities of both verified modules; independent elaborated statement comparison pending.",
+  "additional_baseline": [
+    {
+      "path": "lean/Strengthened.lean",
+      "git_blob_sha": "c8d182e1900556bf41da05dfd67496f4d04fec3e"
+    }
+  ]
 }

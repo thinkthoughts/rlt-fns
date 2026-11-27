@@ -1,0 +1,5 @@
+# RLT-FNS-001d — Candidate correspondence extensions
+
+Six new theorem candidates and one rational coordinate definition. Preserve both previously verified modules exactly. General bijection on ZMod L follows from the pinned Mathlib coe_mul_inv_eq_one theorem; for positive L this is the finite residue permutation. Coordinate definition takes explicit grid parameters, not the full M-to-L/stride selection algorithm. The M=3 witness is instantiated at L=2, pr=5, pc=7; affine transform preserves collision. Matrix factorization through Fin 2 and general minor identity establish structural groundwork; formal Matrix.rank inequality remains open. Local Taylor ratio adds arbitrarily small positive scale; actual C1 regularity and Big-O theorem remain open. No Vogel-specific result yet.
+
+Gate checks both previously verified source blobs and exact registered axiom report set. Elaborated statement comparator, declaration inventory, adversarial gate tests and independent acceptance remain pending. New declarations not compiled yet; run scripts/verify.sh on VPS. No RLT or upstream changes.

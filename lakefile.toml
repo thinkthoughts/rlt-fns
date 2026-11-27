@@ -1,6 +1,6 @@
 name = "rlt_fns"
 version = "0.1.0"
-defaultTargets = ["FNS", "Strengthened"]
+defaultTargets = ["FNS", "Strengthened", "Correspondence"]
 
 [[require]]
 name = "mathlib"
@@ -13,4 +13,8 @@ srcDir = "lean"
 
 [[lean_lib]]
 name = "Strengthened"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Correspondence"
 srcDir = "lean"
