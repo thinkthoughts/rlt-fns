@@ -12,6 +12,7 @@ theorem coprime_stride_bijective (L p : ℕ) (h : Nat.Coprime p L) :
       (by rw [mul_comm, hi]) hab
   · intro y
     refine ⟨(p : ZMod L)⁻¹ * y, ?_⟩
+    change (p : ZMod L) * ((p : ZMod L)⁻¹ * y) = y
     rw [← mul_assoc, hi, one_mul]
 
 -- Parameterized rational grid; L, pr and pc are supplied by the caller.
@@ -39,10 +40,10 @@ theorem rot_collision_transformed (cx cy s : ℚ) :
 theorem cartesian_factorization {m n : Type*} (a : m → ℝ) (b : n → ℝ) :
     ∃ U : Matrix m (Fin 2) ℝ, ∃ V : Matrix (Fin 2) n ℝ,
       ∀ i j, (U * V) i j = a i + b j := by
-  refine ⟨fun i k => if k = 0 then a i else 1,
-    fun k j => if k = 0 then 1 else b j, ?_⟩
+  refine ⟨Matrix.of (fun i k => if k = 0 then a i else 1),
+    Matrix.of (fun k j => if k = 0 then 1 else b j), ?_⟩
   intro i j
-  simp [Matrix.mul_apply, Fin.sum_univ_two]
+  simp [Matrix.mul_apply, Fin.sum_univ_two, Matrix.of_apply]
 
 theorem cartesian_minor_general {m n : Type*} (a : m → ℝ) (b : n → ℝ)
     (i j k : m) (x y z : n) :

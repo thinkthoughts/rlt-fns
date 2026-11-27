@@ -1,0 +1,4 @@
+User-reported VPS transcript at 32f5d6193c8344f0ea98e5617ec97592d3d40021.
+Exact checks and all three regression tests passed (0.616s).
+Lake build failed in Correspondence.lean at line 15 (rewrite under unreduced lambda application) and line 45 (matrix constructor elaboration ambiguity).
+Axiom gate not reached. Repair uses explicit change and Matrix.of; no theorem statements changed. Replay pending.
